@@ -23,4 +23,4 @@ Built into scikit-learn (`load_iris`): 150 samples, 4 features.
 Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn
 
 ## How to run
-Open `TASK_1.ipynb` in Jupyter and run all cells.
+Open `Iris Flower Classification.ipynb` in Jupyter and run all cells.
