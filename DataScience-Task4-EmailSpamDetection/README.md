@@ -59,7 +59,7 @@ Recall is the share of actual spam that the model catches. Low recall lets spam,
 3. Open and run all cells:
  
    ```bash
-   jupyter notebook TASK_4.ipynb
+   jupyter notebook Email Spam Detection.ipynb
    ```
  
 ## Project Files
